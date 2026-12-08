@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this resource, please cite the relevant version."
+title: "AI-Driven Software Reliability Engineering"
+type: software
+authors:
+  - family-names: Shukla
+    given-names: Sidharth
+repository-code: "https://github.com/sidharth8891/ai-driven-software-reliability"
+abstract: "An educational knowledge repository on agentic test automation, AI evaluation, computational efficiency and trustworthy software engineering."
+keywords:
+  - software reliability
+  - test automation
+  - AI evaluation
+  - agentic AI
