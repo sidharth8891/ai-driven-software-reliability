@@ -1,0 +1,14 @@
+{
+  "name": "playwright-triage-lab",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@playwright/test": "1.62.1"
+  },
+  "scripts": {
+    "demo": "node demo.ts",
+    "test": "node --test triage.test.ts"
+  }
+}

@@ -7,6 +7,18 @@ A practical learning path for QA engineers, SDETs and software engineers buildin
 
 > Don't just automate testing with AI. Learn to engineer the reliability of AI-powered systems.
 
+## Hands-on lab · 47 Playwright failures
+
+[**Try the agent skills and workflows example**](examples/playwright-triage/README.md) from the [LinkedIn post](https://lnkd.in/p/g2pNy8Jg). Investigate 47 synthetic failures, keep the checkout defect visible and check whether an agent proposed the right action for every test.
+
+From the repository root with Node.js 24 or newer, run
+
+```sh
+node examples/playwright-triage/demo.ts
+```
+
+The demo runs offline without an API key or package installation. Explore the [five reusable skills](.github/skills/) or try the optional [VS Code agent exercise](.github/prompts/triage-regression.prompt.md).
+
 ## Start here
 
 - [The AI Roadmap for QA Engineers & SDETs](roadmaps/AI_Roadmap_for_QA_and_SDETs.md) — ten learning modules, hands-on projects and measurable success criteria.
@@ -46,6 +58,6 @@ The designed PDF edition is planned for this repository; the Markdown roadmap is
 
 ## Scope
 
-This is a personal educational and technical knowledge initiative, independent of any employer. It starts with a learning roadmap; future implementations and benchmarks will be identified as planned until published. No adoption or performance claims are made without supporting evidence.
+This is a personal educational and technical knowledge initiative, independent of any employer. It includes a learning roadmap and reproducible exercises. The project roadmap tracks planned work. No adoption or performance claims are made without supporting evidence.
 
 Please respect the rights of authors and third parties. A repository-wide reuse license has not yet been selected.

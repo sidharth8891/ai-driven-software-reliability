@@ -52,6 +52,8 @@ From traditional automation to AI-driven software reliability engineering. Build
 
 **Measure success:** Verified fix rate, false-heal rate and assertion integrity.
 
+Try the [47-failure Playwright lab](../examples/playwright-triage/README.md) with reusable agent skills, then evaluate the proposed actions against a deterministic reference.
+
 ## 07 — AI evaluation & reliability
 
 **What to learn:** Evaluation sets, correctness, coverage, assertion strength, repeatability and adverse inputs.
